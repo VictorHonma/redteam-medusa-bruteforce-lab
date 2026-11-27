@@ -1,0 +1,4 @@
+msfadmin
+123456
+password
+ftp
